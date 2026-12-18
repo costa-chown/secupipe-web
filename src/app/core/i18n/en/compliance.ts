@@ -1,0 +1,61 @@
+/** Englische Texte: compliance. Schlüssel ist der deutsche Text, genau wie er im Code steht. */
+export const COMPLIANCE: Record<string, string> = {
+  // Policies
+  Policies: 'Policies',
+  'Regeln, die in CI/CD und im Cluster geprüft werden. Blockierende Regeln stoppen Release oder Deployment.':
+    'Rules checked in CI/CD and in the cluster. Blocking rules stop the release or deployment.',
+  'Neue Policy': 'New policy',
+  Policy: 'Policy',
+  Regel: 'Rule',
+  'Gilt für': 'Applies to',
+  Modus: 'Mode',
+  Verstöße: 'Violations',
+  Aktiv: 'Active',
+  '{name} aktiv': '{name} active',
+  blockieren: 'block',
+  warnen: 'warn',
+  'Alle Produkte': 'All products',
+  'Alle Assets': 'All assets',
+
+  // Anforderungen
+  Anforderungen: 'Requirements',
+  'Regelwerke mit automatisch verknüpften Nachweisen': 'Frameworks with automatically linked evidence',
+  Regelwerk: 'Framework',
+  'CRA Anhang I': 'CRA Annex I',
+  'BSI IT-Grundschutz': 'BSI IT-Grundschutz',
+  'NIS2 Art. 21': 'NIS2 Art. 21',
+  Erfüllungsgrad: 'Compliance level',
+  erfüllt: 'met',
+  teilweise: 'partial',
+  offen: 'open',
+  'nicht bewertet': 'not assessed',
+  Anforderung: 'Requirement',
+  Nachweise: 'Evidence',
+  Status: 'Status',
+  'kein Nachweis': 'no evidence',
+  'wird automatisch aktualisiert': 'updated automatically',
+  Zuordnen: 'Assign',
+
+  // Nachweise
+  'Belege aus Pipelines, Agenten und Entscheidungen, gebündelt als Nachweispaket für Audit oder Behörde':
+    'Records from pipelines, agents and decisions, bundled as an evidence package for audits or authorities',
+  'Regelwerk für das Paket': 'Framework for the package',
+  'Wird erstellt …': 'Creating …',
+  'Nachweispaket erstellen': 'Create evidence package',
+  Herunterladen: 'Download',
+  'Nachweispaket {id} erstellt: Übersicht, Anforderungen, SBOMs, VEX, Sicherheitsberichte, Meldungen und Protokoll als ZIP.':
+    'Evidence package {id} created: overview, requirements, SBOMs, VEX, security reports, notifications and audit log as a ZIP.',
+  Nachweis: 'Evidence',
+  Typ: 'Type',
+  Quelle: 'Source',
+  Erstellt: 'Created',
+  CRA: 'CRA',
+  NIS2: 'NIS2',
+  SBOM: 'SBOM',
+  'Scan-Bericht': 'Scan report',
+  VEX: 'VEX',
+  Signatur: 'Signature',
+  Konfiguration: 'Configuration',
+  Dokument: 'Document',
+  Nachweispaket: 'Evidence package',
+};
